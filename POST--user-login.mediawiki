@@ -1,0 +1,24 @@
+"POST": {
+  "path": "/users/login",
+  "description": "Log in an existing user",
+  "request": {
+    "body": {
+      "email": "john.doe@example.com",
+      "password": "johndoe!"
+    }
+  },
+  "response": {
+    "200": {
+      "description": "Login successful",
+      "example": {
+        "message": "Login successful",
+        "user": {
+          "email": "john.doe@example.com"
+        }
+      }
+    },
+    "400": {
+      "description": "Validation error"
+    }
+  }
+}
