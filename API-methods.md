@@ -1,6 +1,6 @@
-**POST** /account/login
+**POST** /user/login
 
-**POST** /account/register
+**POST** /user/register
 
 **POST** /transaction
 
