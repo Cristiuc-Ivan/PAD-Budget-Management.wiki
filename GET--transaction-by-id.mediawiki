@@ -1,0 +1,29 @@
+{
+  "GET": {
+    "path": "/transaction/:id",
+    "description": "Retrieve a specific transaction by its ID.",
+    "request": {
+      "params": {
+        "id": "number"
+      }
+    },
+    "response": {
+      "200": {
+        "description": "Transaction retrieved successfully.",
+        "example": {
+          "id": "12345",
+          "type": "Revenue",
+          "amount": 1000,
+          "date": "2024-11-01",
+          "category": "Salary"
+        }
+      },
+      "404": {
+        "description": "Transaction not found.",
+        "example": {
+          "error": "Transaction with ID 12345 not found."
+        }
+      }
+    }
+  }
+}
