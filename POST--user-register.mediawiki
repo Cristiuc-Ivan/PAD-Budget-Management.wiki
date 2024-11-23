@@ -1,25 +1,27 @@
-"POST": {
-  "path": "/users/register",
-  "description": "Register a new user",
-  "request": {
-    "body": {
-      "firstName": "Alice",
-      "secondName": "Brown",
-      "email": "alice.brown@example.com",
-      "password": "alice123"
-    }
-  },
-  "response": {
-    "201": {
-      "description": "User registered",
-      "example": {
+{
+  "POST": {
+    "path": "/users/register",
+    "description": "Register a new user",
+    "request": {
+      "body": {
         "firstName": "Alice",
         "secondName": "Brown",
-        "email": "alice.brown@example.com"
+        "email": "alice.brown@example.com",
+        "password": "alice123"
       }
     },
-    "400": {
-      "description": "Validation error"
+    "response": {
+      "201": {
+        "description": "User registered",
+        "example": {
+          "firstName": "Alice",
+          "secondName": "Brown",
+          "email": "alice.brown@example.com"
+        }
+      },
+      "400": {
+        "description": "Validation error"
+      }
     }
   }
 }
