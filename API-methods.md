@@ -4,8 +4,10 @@
 
 **POST** /transaction
 
-**GET** /transaction/:id 
+**GET** /user/transactions
 
-**PUT** /transaction/:id 
+**GET** /transaction/:id
 
-**DELETE** /transaction/:id 
+**PUT** /transaction/:id
+
+**DELETE** /transaction/:id
