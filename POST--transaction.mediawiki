@@ -1,25 +1,27 @@
-"POST": {
-  "description": "Create a new transaction",
-  "request": {
-    "body": {
-      "type": "Revenues",
-      "amount": "100",
-      "date": "2024-11-03",
-      "category": "Investment"
-    }
-  },
-  "response": {
-    "201": {
-      "description": "Transaction created",
-      "example": {
+{
+  "POST": {
+    "description": "Create a new transaction",
+    "request": {
+      "body": {
         "type": "Revenues",
-        "amount": 100,
+        "amount": "100",
         "date": "2024-11-03",
         "category": "Investment"
       }
     },
-    "400": {
-      "description": "Validation error"
+    "response": {
+      "201": {
+        "description": "Transaction created",
+        "example": {
+          "type": "Revenues",
+          "amount": 100,
+          "date": "2024-11-03",
+          "category": "Investment"
+        }
+      },
+      "400": {
+        "description": "Validation error"
+      }
     }
   }
 }
