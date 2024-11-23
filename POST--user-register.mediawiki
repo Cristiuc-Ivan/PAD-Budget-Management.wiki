@@ -5,7 +5,7 @@
     "request": {
       "body": {
         "firstName": "Alice",
-        "secondName": "Brown",
+        "lastName": "Brown",
         "email": "alice.brown@example.com",
         "password": "alice123"
       }
@@ -15,7 +15,7 @@
         "description": "User registered",
         "example": {
           "firstName": "Alice",
-          "secondName": "Brown",
+          "lastName": "Brown",
           "email": "alice.brown@example.com"
         }
       },
