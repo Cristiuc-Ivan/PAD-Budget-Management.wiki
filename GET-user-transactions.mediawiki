@@ -1,22 +1,24 @@
-"GET": {
-  "description": "Fetch all transactions",
-  "response": {
-    "200": {
-    "description": "List of transactions",
-      "example": [
-        {
-        "type": "Revenues",
-        "amount": 500,
-        "date": "2024-11-01",
-        "category": "Salary"
-        },
-        {
-        "type": "Expenses",
-        "amount": 100,
-        "date": "2024-11-02",
-        "category": "Food"
-        }
-      ]
+{
+  "GET": {
+    "description": "Fetch all transactions",
+    "response": {
+      "200": {
+        "description": "List of transactions",
+        "example": [
+          {
+            "type": "Revenues",
+            "amount": 500,
+            "date": "2024-11-01",
+            "category": "Salary"
+          },
+          {
+            "type": "Expenses",
+            "amount": 100,
+            "date": "2024-11-02",
+            "category": "Food"
+          }
+        ]
+      }
     }
   }
 }
