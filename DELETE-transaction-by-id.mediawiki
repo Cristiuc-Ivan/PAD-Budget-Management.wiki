@@ -1,17 +1,20 @@
-"DELETE": {
-  "path": "/transactions/:id",
-  "description": "Delete a transaction",
-  "request": {
-    "params": {
-      "id": "string"
-    }
-  },
-  "response": {
-    "204": {
-      "description": "Transaction deleted"
+{
+  "DELETE": {
+    "path": "/transactions/:id",
+    "description": "Delete a transaction",
+    "request": {
+      "params": {
+        "id": "string"
+      }
     },
-    "404": {
-      "description": "Transaction not found"
+    "response": {
+      "204": {
+        "description": "Transaction deleted"
+      },
+      "404": {
+        "description": "Transaction not found"
+      }
     }
   }
 }
+
