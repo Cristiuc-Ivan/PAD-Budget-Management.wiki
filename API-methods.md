@@ -6,6 +6,6 @@
 
 **GET** /transaction/:id 
 
-**PATCH** /transaction/:id 
+**PUTH** /transaction/:id 
 
 **DELETE** /transaction/:id 
