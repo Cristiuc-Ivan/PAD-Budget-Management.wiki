@@ -1,28 +1,38 @@
 {
-  "method": "GET",
-  "description": "Retrieve transactions for the last 24 hours.",
-  "queryParameters": {
-    "filter": "day"
-  },
-  "response": {
-    "200": {
-      "description": "List of transactions for the last 24 hours.",
-      "body": [
-        {
-          "id": "1",
-          "type": "expense",
-          "amount": 50,
-          "date": "2024-11-02",
-          "category": "Food"
-        },
-        {
-          "id": "2",
-          "type": "income",
-          "amount": 150,
-          "date": "2024-11-02",
-          "category": "Salary"
+  "GET": {
+    "path": "/transactions?filter=day",
+    "description": "Retrieve transactions for the last 24 hours.",
+    "request": {
+      "queryParameters": {
+        "filter": "day"
+      }
+    },
+    "response": {
+      "200": {
+        "description": "Transactions retrieved successfully.",
+        "example": [
+          {
+            "id": 1,
+            "type": "Expenses",
+            "amount": 50,
+            "date": "2024-11-02",
+            "category": "Food"
+          },
+          {
+            "id": 2,
+            "type": "Revenue",
+            "amount": 200,
+            "date": "2024-11-02",
+            "category": "Freelance"
+          }
+        ]
+      },
+      "404": {
+        "description": "No transactions found.",
+        "example": {
+          "error": "No transactions found for the last 24 hours."
         }
-      ]
+      }
     }
   }
 }
