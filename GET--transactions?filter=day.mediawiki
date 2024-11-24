@@ -24,6 +24,13 @@
             "amount": 200,
             "date": "2024-11-02",
             "category": "Freelance"
+          },
+          {
+            "id": 3,
+            "type": "Expenses",
+            "amount": 75,
+            "date": "2024-11-02",
+            "category": "Entertainment"
           }
         ]
       },
