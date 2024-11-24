@@ -1,0 +1,28 @@
+{
+  "method": "GET",
+  "description": "Retrieve transactions for the last 24 hours.",
+  "queryParameters": {
+    "filter": "day"
+  },
+  "response": {
+    "200": {
+      "description": "List of transactions for the last 24 hours.",
+      "body": [
+        {
+          "id": "1",
+          "type": "expense",
+          "amount": 50,
+          "date": "2024-11-02",
+          "category": "Food"
+        },
+        {
+          "id": "2",
+          "type": "income",
+          "amount": 150,
+          "date": "2024-11-02",
+          "category": "Salary"
+        }
+      ]
+    }
+  }
+}
