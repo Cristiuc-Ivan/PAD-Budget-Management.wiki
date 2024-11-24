@@ -1,0 +1,31 @@
+{
+  "GET": {
+    "path": "/transactions?filter=week",
+    "description": "Retrieve transactions for the last 7 days.",
+    "request": {
+      "queryParameters": {
+        "filter": "week"
+      }
+    },
+    "response": {
+      "200": {
+        "description": "Transactions retrieved successfully.",
+        "example": [
+          {
+            "id": 3,
+            "type": "Expenses",
+            "amount": 20,
+            "date": "2024-11-01",
+            "category": "Transport"
+          }
+        ]
+      },
+      "404": {
+        "description": "No transactions found.",
+        "example": {
+          "error": "No transactions found for the last 7 days."
+        }
+      }
+    }
+  }
+}
