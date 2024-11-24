@@ -12,11 +12,32 @@
         "description": "Transactions retrieved successfully.",
         "example": [
           {
-            "id": 3,
+            "id": 4,
             "type": "Expenses",
-            "amount": 20,
-            "date": "2024-11-01",
+            "amount": 100,
+            "date": "2024-10-30",
+            "category": "Shopping"
+          },
+          {
+            "id": 5,
+            "type": "Revenue",
+            "amount": 500,
+            "date": "2024-10-29",
+            "category": "Salary"
+          },
+          {
+            "id": 6,
+            "type": "Expenses",
+            "amount": 30,
+            "date": "2024-10-28",
             "category": "Transport"
+          },
+          {
+            "id": 7,
+            "type": "Expenses",
+            "amount": 40,
+            "date": "2024-10-27",
+            "category": "Groceries"
           }
         ]
       },
